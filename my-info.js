@@ -10,7 +10,7 @@ const MY_INFO = {
   // ---------- The basics ----------
   name: "Saroop Ahmad",
   greeting: "Hello, I'm Saroop Ahmad.",
-  tagline: "A Computer science student whos always looking to learn and grow.",
+  tagline: "A Computer science student who's always looking to learn and grow.",
 
   // ---------- Logo ----------
   initials: "SA",      // shown inside the hexagon logo
