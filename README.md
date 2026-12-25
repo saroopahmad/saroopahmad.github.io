@@ -1,1 +1,1 @@
-https://github.com/saroopahmad/saroopahmad.github.io.git
+https://saroopahmad.github.io
