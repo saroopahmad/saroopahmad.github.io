@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" id="favicon" href="data:,">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">  
+  <title>My Website</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header>
+    <!-- opening logo animation -->
+    <div class="opening-animation">
+  <div class="logo-opening">
+    <img class="logo" src="data:," data-logo alt="Logo">
+  </div>
+</div>
+    
+<!-- left corner logo -->
+<a href="index.html" class="logo-link">
+  <div class="logo-container">
+    <img class="logo logo-right" src="data:," data-logo alt="Logo">
+  </div>
+</a>
+
+    <!-- Hamburger icon -->
+    <div class="hamburger" id="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+
+    <!-- Navbar -->
+    <nav>
+      <ul id="nav-links">
+        <li><a href="javascript:void(0);" data-section="experience">EXPERIENCE</a></li>
+        <li class="divider">|</li>
+        <li><a href="javascript:void(0);" data-section="projects">PROJECTS</a></li>
+        <li class="divider">|</li>
+        <li class="mobile-only"><a href="javascript:void(0);" data-section="community">COMMUNITY INVOLVEMENT</a></li>
+        <li class="mobile-only"><a href="javascript:void(0);" data-section="certification">CERTIFICATIONS</a></li>
+        <li><a href="about/index.html">ABOUT</a></li>
+        <li class="divider">|</li>
+        <li><a href="contact/index.html">CONTACT</a></li>
+        <!-- Resume link inside dropdown (on mobile) -->
+        <li><a href="#" class="resume-link" target="_blank">RESUME</a></li>
+      </ul>
+    </nav>
+    
+    <a href="#" target="_blank" class="resume-button">RESUME</a>
+  </header>
+  
+  <!-- first section -->
+<div class="main-container">
+ <div class="content">
+    <div class="text-container">
+      <div>
+        <h1 class="typing-effect gradient-text"><span id="main-text"></span><span class="blinking-cursor" id="main-cursor"></span></h1>
+        <p class="typing-effect sub-heading" id="sub-text"><span id="second-text"></span><span class="blinking-cursor" id="second-cursor"></span></p>
+      </div>
+    </div>
+    <img src="images/home-photo.png" alt="" id="home-photo">
+  </div>
+</div>
+  
+<!-- experience section -->
+<div class="container experience-container" id="experience" data-section-id="experience">
+  <h2 class="experience-heading animate-on-scroll">My <span class="gradient-text">Experience</span></h2>
+</div>
+<p class="experience-text grey-text animate-on-scroll">A glimpse into the diverse roles and responsibilities that have shaped my journey.</p>
+<div class="container experience-container">
+  <div class="experience-box-container animate-on-scroll">
+
+    </div>
+    </div>
+
+  <!-- projects section -->
+  <div id="scrollToProjectsAnchor"></div>
+<div class="container projects-container" id="projects" data-section-id="projects">
+  <h2 class="projects-heading animate-on-scroll">My <span class="gradient-text">Projects</span></h2>
+      <p class="projects-text animate-on-scroll">Delve into a collection of my projects that spotlight the fusion of my technical skills and creative innovation.</p>
+       <div class="search-wrapper animate-on-scroll">
+<div class="search-container">
+  <div class="search-bar">
+    <input type="text" id="searchBar" placeholder="Search by project name, language, or tool">
+    <img src="images/projects/searchicon.png" alt="Search" id="searchIcon">
+  </div>
+  <!-- dropdown and icon -->
+  <select id="sortDropdown" style="display: none;"> <!-- Hide the dropdown initially -->
+    <option value="title">Sort by Title</option>
+    <option value="language">Sort by Language</option>
+  </select>
+  <img src="images/projects/dropdown.png" alt="Dropdown" id="sortDropdownIcon">
+</div>
+</div>
+    <div class="project-list"></div>
+    <div class="image-button-container">
+      <button id="moreProjectsButton" class="image-button">
+          <img src="images/projects/more.png" alt="More Projects">
+      </button>
+      <button id="lessProjectsButton" class="image-button" style="display: none;">
+          <img src="images/projects/less.png" alt="Less Projects">
+      </button>
+  </div> 
+</div>
+
+  <!-- Community Involvement section -->
+<div class="community-background-container" id="community" data-section-id="community">
+  <div class="container community-container">
+    <h2 class="community-heading animate-on-scroll">My <span class="gradient-text">Community Involvement</span></h2>
+  </div>
+  <p class="community-text grey-text animate-on-scroll">A look at my active participation and contributions to university clubs and community-building initiatives.</p>
+
+  <div class="carousel-container">
+    <button class="carousel-button prev-button"><i class="fas fa-chevron-left"></i></button>
+    <div class="carousel-track-container">
+      <div class="carousel-track">
+
+      </div>
+    </div>
+    <button class="carousel-button next-button"><i class="fas fa-chevron-right"></i></button>
+  </div>
+</div>
+
+<!-- Certifications section -->
+<div class="certification-background-container" id="certification" data-section-id="certification">
+  <div class="container certification-container">
+    <h2 class="certification-heading animate-on-scroll">My <span class="gradient-text">Certifications</span></h2>
+  </div>
+  <p class="certification-text grey-text animate-on-scroll">A showcase of certifications highlighting my expertise and dedication to continuous learning in technology.</p>
+  
+  <div class="carousel-certification-container"> 
+    <button class="carousel-certification-button prev-button"><i class="fas fa-chevron-left"></i></button>
+    <div class="carousel-track-certification-container">
+      <div class="carousel-certification-track">
+      
+      </div>
+    </div>
+    <button class="carousel-certification-button next-button"><i class="fas fa-chevron-right"></i></button>
+  </div>
+</div>
+
+<!-- Go Up button -->
+<div id="goUpButton" class="image-button" style="display: none;">
+  <img src="images/goup.png" alt="Go Up">
+</div>
+  
+  <!-- footer container -->
+<footer id="contact" data-section-id="contact">
+    <a data-link="github" target="_blank"><img src="images/footer/glogo.png" alt="GitHub"></a>
+    <a data-link="linkedin" target="_blank"><img src="images/footer/llogo.png" alt="LinkedIn"></a>
+    <a data-link="email"><img src="images/footer/elogo.png" alt="Email"></a>
+    <p class="footer-note" id="footer-note"></p>
+</footer>
+
+  <!-- script -->
+  <script src="my-info.js"></script>
+  <script src="site.js"></script>
+  <script src="index.js"></script>
+
+</body>
+</html>
