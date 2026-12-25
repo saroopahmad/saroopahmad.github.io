@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" id="favicon" href="data:,">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <title>My Website</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+<header>
+  <!-- left corner logo -->
+  <a href="../index.html" class="logo-link">
+    <div class="logo-container">
+      <img class="logo logo-right" src="data:," data-logo alt="Logo">
+    </div>
+  </a>
+
+  <!-- Hamburger icon -->
+  <div class="hamburger" id="hamburger">
+    <i class="fas fa-bars"></i>
+  </div>
+
+  <!-- Navbar -->
+  <nav>
+    <ul id="nav-links">
+      <li><a href="javascript:void(0);" data-section="experience">EXPERIENCE</a></li>
+      <li class="divider">|</li>
+      <li><a href="javascript:void(0);" data-section="projects">PROJECTS</a></li>
+      <li class="divider">|</li>
+      <li class="mobile-only"><a href="javascript:void(0);" data-section="community">COMMUNITY INVOLVEMENT</a></li>
+      <li class="mobile-only"><a href="javascript:void(0);" data-section="certification">CERTIFICATIONS</a></li>
+      <li><a href="../about/index.html">ABOUT</a></li>
+      <li class="divider">|</li>
+      <li><a href="../contact/index.html">CONTACT</a></li>
+      <!-- Resume link inside dropdown (on mobile) -->
+      <li><a href="#" class="resume-link" target="_blank">RESUME</a></li>
+    </ul>
+  </nav>
+  
+  <a href="#" target="_blank" class="resume-button">RESUME</a>
+</header>
+
+  <!-- contact call to action -->
+  <div class="container" id="contact">
+    <h2 class="contact-heading animate-on-scroll">Let's <span class="gradient-text">Connect</span></h2>
+  </div>
+  <p class="contact-text grey-text animate-on-scroll">Have a project, opportunity, or question in mind? I'd love to hear from you! Feel free to get in touch, and I'll get back to you as soon as possible.</p>
+  </div>
+  </div>
+
+<!-- contact inputs section -->
+<div class="contact-content">
+  <img src="../images/connect.jpg" alt="Image" class="contact-image">
+  <div class="form-container">
+    <form id="contact-form">
+      <input type="text" id="name" name="name" placeholder="Name*" required>
+      <input type="email" id="email" name="email" placeholder="Email Address*" required
+        pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+        oninvalid="this.setCustomValidity('Please enter a valid email address')"
+        oninput="setCustomValidity('')">
+      
+      <div id="subject-container" style="position: relative;">
+        <select id="subject" name="subject" required>
+          <option value="" disabled selected>Subject*</option>
+          <option value="Question">Question</option>
+          <option value="Project">Project</option>
+          <option value="Opportunity">Opportunity</option>
+          <option value="Other">Other</option>
+        </select>
+        
+        <!-- Input for custom "Other" subject -->
+        <input type="text" id="other-input" name="other-subject" placeholder="Type in subject*" style="display: none;"/>
+      </div>
+    
+      <textarea id="message" name="message" placeholder="Message*" rows="5" required></textarea>
+    
+      <button type="submit" class="submit-btn"><i class="fas fa-paper-plane"></i></button>
+    </form>    
+  </div>
+</div>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <a data-link="github" target="_blank"><img src="../images/footer/glogo.png" alt="GitHub"></a>
+    <a data-link="linkedin" target="_blank"><img src="../images/footer/llogo.png" alt="LinkedIn"></a>
+    <a data-link="email"><img src="../images/footer/elogo.png" alt="Email"></a>
+    <p class="footer-note" id="footer-note"></p>
+    
+  <!-- script -->
+  <script src="../my-info.js"></script>
+  <script src="../site.js"></script>
+  <script src="contact.js"></script>
+</body>
+
+</footer>
+</html>
